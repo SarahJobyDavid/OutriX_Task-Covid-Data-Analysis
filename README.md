@@ -4,7 +4,7 @@ This project performs comprehensive exploratory data analysis (EDA) on COVID-19 
 
 ## Project Overview
 
-Built for Google Colab, the notebook handles real-world COVID-19 data with pandas for manipulation and matplotlib for plotting key metrics like confirmed cases and deaths. It supports interactive file uploads, making it ideal for quick analysis sessions.
+The notebook handles real-world COVID-19 data with pandas for manipulation and matplotlib for plotting key metrics like confirmed cases and deaths. It supports interactive file uploads, making it ideal for quick analysis sessions.
 
 ## Core Analysis Workflow
 
