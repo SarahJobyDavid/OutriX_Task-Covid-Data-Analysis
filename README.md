@@ -1,26 +1,60 @@
-## COVID-19 Data Analysis
 
-This project performs comprehensive exploratory data analysis (EDA) on COVID-19 datasets to uncover patterns in case distribution, mortality rates, and temporal trends across regions. The Jupyter notebook processes uploaded CSV files, revealing insights through data cleaning, statistical summaries, and visualizations that highlight pandemic progression.
+# Global COVID-19 Data Exploration & Visualization
 
-## Project Overview
+## 📌 Project Overview
 
-The notebook handles real-world COVID-19 data with pandas for manipulation and matplotlib for plotting key metrics like confirmed cases and deaths. It supports interactive file uploads, making it ideal for quick analysis sessions.
+This repository contains a data analysis pipeline that explores global COVID-19 trends, mortality rates, and regional impacts. The project focuses on data spanning from late 2019 to late 2020, transforming raw health metrics into actionable insights through statistical summaries and time-series visualizations.
 
-## Core Analysis Workflow
+## 📊 Key Features & Analysis
 
-The project follows a structured EDA pipeline tailored for epidemiological data.
+* **Data Cleaning:** Automated date normalization using `pd.to_datetime` and handling of missing values.
+* **Feature Engineering:** Calculated **Cases per Million** and **Deaths per Million** to provide fair comparisons across countries with varying population sizes.
+* **Statistical Summaries:** Automated calculation of average global cases and identification of the top 3 countries by total case count.
+* **Visualizations:** * **Time-Series Analysis:** Monthly case trends for the United States and other highly impacted nations.
+* **Comparative Analytics:** Bar charts comparing the top 5 countries by mortality rate per capita.
 
-- File ingestion prompts users to upload CSVs with columns for dates, locations, cases, and deaths, then loads them into DataFrames for inspection.  
-- Data exploration includes shape checks, column summaries, missing value detection, and basic statistics to understand dataset structure and quality.  
-- Preprocessing steps convert date formats, handle nulls, and aggregate by time periods or regions for trend analysis.  
 
-## Key Visualizations
 
-Multiple matplotlib plots provide visual insights into COVID-19 dynamics.
+## 🛠️ Tech Stack
 
-- Line charts track cumulative cases and deaths over time, identifying inflection points and growth rates.  
-- Bar graphs compare regional impacts, such as top-affected countries or states by total cases.  
-- Additional plots examine daily new cases, recovery trends, and correlations between variables.  
+* **Language:** Python
+* **Libraries:** * **Pandas:** For data manipulation and cleaning.
+* **Matplotlib:** For static data visualizations.
+
+
+* **Environment:** Google Colab / Jupyter Notebook
+
+## 📈 Insights from the Data
+
+Based on the current analysis:
+
+* **Total Volume:** The United States, India, and Brazil emerged as the countries with the highest total case counts during this period.
+* **Per Capita Impact:** By calculating deaths per million, we can observe that high case counts do not always correlate linearly with the highest mortality rates per capita, highlighting differences in regional healthcare responses.
+
+## 🚀 Getting Started
+
+1. Clone this repository:
+```bash
+git clone https://github.com/SarahJobyDavid/Covid-Data-Analysis.git
+
+```
+
+
+2. Ensure you have the required libraries installed:
+```bash
+pip install pandas matplotlib
+
+```
+
+
+3. Open `Covid_Data_Analysis.ipynb` in Jupyter Notebook or Google Colab.
+4. Upload the `Covid Data.csv` file when prompted.
+
+
+
+---
+
+
 
 ## Dataset Insights
 
@@ -34,30 +68,15 @@ Environment: Google Colab (uses `google.colab.files` for upload) or local Jupyte
 
 No additional installations are needed in Colab, as it pre-installs pandas and matplotlib.
 
-## Usage
+## Key Visualizations
 
-**Open in Google Colab:**  
-- Go to Google Colab.  
-- Upload the notebook: `File > Upload notebook > Select "Covid_Data_Analysis.ipynb"`.
+Multiple matplotlib plots provide visual insights into COVID-19 dynamics.
 
-**Prepare Data:**  
-Ensure you have a CSV file with COVID-19 data. Expected columns include:  
-- `date`: Date of record.  
-- `location`: Country name.  
-- `total_cases`: Cumulative cases.  
-- `total_deaths`: Cumulative deaths.  
-- `population`: Country population.  
-- `iso_code`: 3-letter ISO country code.  
+* Line charts track cumulative cases and deaths over time, identifying inflection points and growth rates.  
+* Bar graphs compare regional impacts, such as top-affected countries or states by total cases.  
+* Additional plots examine daily new cases, recovery trends, and correlations between variables.
 
-Example data source: Our World in Data (OWID) COVID-19 dataset.
+## 📂 Repository Structure
 
-**Run the Notebook:**  
-- Execute cells sequentially (Shift+Enter).  
-- In the upload cell, provide your CSV when prompted.  
-- The notebook will process the data, print summaries, and display plots.
-
-**Expected Outputs:**  
-- Console prints: Data shape, date range, averages, and top countries by key metrics.  
-- Plots:  
-  - US monthly cases.  
-  - Top 3 countries’ monthly cases (as of the latest date in the dataset, for example up to October 2020).
+* `Covid_Data_Analysis.ipynb`: Main analysis notebook containing code and visualizations.
+* `Covid Data.csv`: Raw dataset used for the analysis.
